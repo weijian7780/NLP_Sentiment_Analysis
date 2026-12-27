@@ -1,0 +1,4 @@
+# Library for app.py (tested with Python 3.13). evaluate_ollama.py needs no extra libraries.
+# Ollama is installed separately: https://ollama.com
+# Fine-tuning has its own list: requirements-finetune.txt
+streamlit==1.52.2

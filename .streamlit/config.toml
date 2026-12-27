@@ -1,0 +1,22 @@
+# Settings for app.py
+
+[server]
+# Only this computer can open the app. To let phones and laptops on the same Wi-Fi open it too, run:
+#   python -m streamlit run app.py --server.address 0.0.0.0
+address = "localhost"
+
+[browser]
+# Do not send usage statistics to Streamlit.
+gatherUsageStats = false
+
+[client]
+# Hide developer menus and technical error details from visitors.
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[theme]
+base = "light"
+primaryColor = "#1F4E8C"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F5F9"
+textColor = "#1B2733"

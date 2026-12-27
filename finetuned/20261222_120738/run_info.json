@@ -1,0 +1,55 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_version": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "trial": false,
+  "training_texts": 993,
+  "left_out": {
+    "English": [
+      "136",
+      "169",
+      "300",
+      "302",
+      "316",
+      "363",
+      "392"
+    ],
+    "Indonesian": []
+  },
+  "epochs": 4,
+  "batch": 8,
+  "learning_rate": 0.0001,
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "seed": 42,
+  "best": {
+    "mean_f1": 0.8946,
+    "epoch": 2,
+    "scores": {
+      "English": {
+        "texts": 100,
+        "correct": 93,
+        "accuracy": 0.93,
+        "macro_f1": 0.924,
+        "f1_positive": 0.96,
+        "f1_neutral": 0.8511,
+        "f1_negative": 0.961,
+        "invalid_answers": 1
+      },
+      "Indonesian": {
+        "texts": 100,
+        "correct": 88,
+        "accuracy": 0.88,
+        "macro_f1": 0.8653,
+        "f1_positive": 0.9315,
+        "f1_neutral": 0.7727,
+        "f1_negative": 0.8916,
+        "invalid_answers": 0
+      }
+    }
+  },
+  "training_minutes": 7.63,
+  "peak_gpu_memory_gb": 1.8,
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "torch": "2.9.1+cu128"
+}

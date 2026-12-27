@@ -1,0 +1,5 @@
+﻿split,model,language,texts,correct,accuracy,macro_f1,f1_positive,f1_neutral,f1_negative,invalid_answers,median_ms,model_memory_mb,model_memory_on_gpu_mb,gpu_used_before_mib,gpu_used_after_mib,gpu,ollama_version
+valid,qwen2.5-nusax:1.5b,English,100,92,0.92,0.9125,0.9315,0.8571,0.9487,0,42.7,1169,1169,1357,2565,NVIDIA GeForce RTX 4050 Laptop GPU,0.40.22
+valid,qwen2.5-nusax:1.5b,Indonesian,100,89,0.89,0.8796,0.9167,0.8085,0.9136,0,46.0,1169,1169,1357,2565,NVIDIA GeForce RTX 4050 Laptop GPU,0.40.22
+valid,qwen2.5-nusax-v2:1.5b,English,100,90,0.9,0.8845,0.9459,0.7826,0.925,0,44.2,1169,1169,1356,2565,NVIDIA GeForce RTX 4050 Laptop GPU,0.40.22
+valid,qwen2.5-nusax-v2:1.5b,Indonesian,100,85,0.85,0.8354,0.9014,0.7442,0.8605,0,45.9,1169,1169,1356,2565,NVIDIA GeForce RTX 4050 Laptop GPU,0.40.22

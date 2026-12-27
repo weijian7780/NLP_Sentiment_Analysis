@@ -1,0 +1,13 @@
+# Libraries for finetune_qlora.py (tested with Python 3.13 on Windows 11, NVIDIA RTX 4050).
+# Install them in a separate environment, because this replaces PyTorch with the GPU version:
+#
+#   python -m venv C:\nlp_finetune_env
+#   C:\nlp_finetune_env\Scripts\python -m pip install -r requirements-finetune.txt
+#   C:\nlp_finetune_env\Scripts\python finetune_qlora.py --trial
+
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.9.1+cu128
+transformers==4.57.3
+peft==0.18.1
+accelerate==1.12.0
+bitsandbytes==0.49.2
